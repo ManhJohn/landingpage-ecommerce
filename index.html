@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="an ecommerce website"/>
+  <link rel="stylesheet" href="./css/styles.css" />
+  <link rel="stylesheet" href="./css/index.css" />
+  <link rel="stylesheet" href="./css/media.css" />
+  <link rel="icon" type="image" href="./images/logo.jpg"/>
+  <title>Ecommerce</title>
+</head>
+<body>
+  <nav class="nav">
+    <div class="navOption navOption1">
+      <a class="nav__link">About Us</a>
+      <a class="nav__link">My Account</a>
+      <a class="nav__link">Featured Products</a>
+    </div>
+
+    <div class="navOption navOption2">
+      <a class="nav__link">Order Tracking</a>
+      <select class="navSelect">
+        <option class="navOption">English</option>
+        <option class="navOption">Chinese</option>
+      </select>
+      <select class="navSelect">
+        <option class="navOption">USD</option>
+        <option class="navOption">NDT</option>
+      </select>
+    </div>
+  </nav>
+
+  <header class="header">
+    <div class="headerLogo">
+      <button class="menuBtn">
+        <img class="icon menu__img" src="./images/icons/menu.png" alt="menu"/>
+      </button>
+      <img class="logo__img" src="./images/logo.jpg" alt="logo"/>
+      LOGO
+    </div>
+
+    <form class="searchForm">
+      <select class="searchSelect">
+        <option class="searchOption">All</option>
+        <option class="searchOption">Smartphones</option>
+        <option class="searchOption">Computers</option>
+      </select>
+
+      <input class="search__input" type="search" placeholder="Search your favorite product..."/>
+
+      <button class="searchBtn">
+        Search
+      </button>
+    </form>
+
+    <div class="headerShop">
+      <button class="shopBtn">
+        <img class="icon user__img" src="./images/icons/user.png" alt="account"/>
+        <div class="shopRegister">
+          <span class="shop__signin">Sign in</span>
+          <span class="shop__account">Account</span>
+        </div>
+      </button>
+
+      <button class="shopBtn">
+        <div class="shop__number favorite__number">0</div>
+        <img class="icon heart__img" src="./images/icons/heart.png" alt="favorites"/>
+      </button>
+
+      <button class="shopBtn">
+        <div class="shop__number cart__number">0</div>
+        <img class="icon cart__img" src="./images/icons/cart.png" alt="cart"/>
+      </button>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="hero">
+      <aside class="sidebar">
+        <button class="sidebarBtn">
+          <img class="icon menu__img" src="./images/icons/menu.png" alt="menu"/>
+          All Categories
+          <img class="icon arrow__img" src="./images/icons/down-arrow.png" alt="more"/>
+        </button>
+        <button class="sidebarBtn">
+          <img class="icon cellphone__img" src="./images/icons/cellphone.png" alt="cell phone"/>
+          <div class="sidebar__theme">
+            Cell phones
+          </div>
+          <img class="icon arrow__img" src="./images/icons/right-arrow.png" alt="more"/>
+        </button>
+        <button class="sidebarBtn">
+          <img class="icon computer__img" src="./images/icons/computer.png" alt="computer"/>
+          <div class="sidebar__theme">
+            Computers & Accessories
+          </div>
+          <img class="icon arrow__img" src="./images/icons/right-arrow.png" alt="more"/>
+        </button>
+        <button class="sidebarBtn">
+          <img class="icon television_img" src="./images/icons/tivi.png" alt="television"/>
+          <div class="sidebar__theme">
+            Television & Video
+          </div>
+          <img class="icon arrow__img" src="./images/icons/right-arrow.png" alt="more"/>
+        </button>
+        <button class="sidebarBtn">
+          <img class="icon cellphone__img" src="./images/icons/smartwatch.png" alt="smartwatch"/>
+          <div class="sidebar__theme">
+            Smartwatches
+          </div>
+          <img class="icon arrow__img" src="./images/icons/right-arrow.png" alt="more"/>
+        </button>
+        <button class="sidebarBtn">
+          <img class="icon headphones__img" src="./images/icons/headphones.png" alt="headphones"/>
+          <div class="sidebar__theme">
+            Headphones
+          </div>
+          <img class="icon arrow__img" src="./images/icons/right-arrow.png" alt="more"/>
+        </button>
+        <button class="sidebarBtn">
+          <img class="icon cellphone__img" src="./images/icons/camera.png" alt="camera"/>
+          <div class="sidebar__theme">
+            Camera & Photo
+          </div>
+          <img class="icon arrow__img" src="./images/icons/right-arrow.png" alt="more"/>
+        </button>
+        <button class="sidebarBtn">
+          <img class="icon controller__img" src="./images/icons/controller.png" alt="video games"/>
+          <div class="sidebar__theme">
+            Video Games
+          </div>
+          <img class="icon arrow__img" src="./images/icons/right-arrow.png" alt="more"/>
+        </button>
+        <button class="sidebarBtn">
+          <img class="icon football__img" src="./images/icons/football.png" alt="sports"/>
+          <div class="sidebar__theme">
+            Sports & Outdoors
+          </div>
+          <img class="icon arrow__img" src="./images/icons/right-arrow.png" alt="more"/>
+        </button>
+        <button class="sidebarBtn">
+          <img class="icon tag__img" src="./images/icons/tag.png" alt="best sellers"/>
+          <div class="sidebar__theme">
+            Best Sellers
+          </div>
+          <img class="icon arrow__img" src="./images/icons/right-arrow.png" alt="more"/>
+        </button>
+        <button class="sidebarBtn">
+          <img class="icon top__img" src="./images/icons/top.png" alt="top 100"/>
+          <div class="sidebar__theme">
+            Top 100 Offers
+          </div>
+          <img class="icon arrow__img" src="./images/icons/right-arrow.png" alt="more"/>
+        </button>
+        <button class="sidebarBtn">
+          <img class="icon new__img" src="./images/icons/new.png" alt="new arrivals"/>
+          <div class="sidebar__theme">
+            New Arrivals
+          </div>
+          <img class="icon arrow__img" src="./images/icons/right-arrow.png" alt="more"/>
+        </button>
+      </aside>
+
+      <section class="heroSection">
+        <nav class="heroNav">
+          <div class="heroNavSlide">
+            <select class="heroSelect">
+              <option class="heroOption">Home</option>
+              <option class="heroOption">Shop</option>
+            </select>
+            <button class="heroBtn">
+              <img class="small__icon cellphone__img" src="./images/icons/cellphone.png" alt="smartphones"/>
+              Cell Phones
+            </button>
+            <button class="heroBtn">
+              <img class="small__icon headphones__img" src="./images/icons/headphones.png" alt="headphones"/>
+              Headphones
+            </button>
+            <a class="hero__link">Blog</a>
+            <a class="hero__link">Contact</a>
+          </div>
+
+          <button class="discountBtn">
+            <img class="icon discount__img" src="./images/icons/discount.png" alt="discount"/>
+            Super discount
+            <img class="icon discount__arrow__img" src="./images/icons/down-arrow.png" alt="options"/>
+          </button>
+        </nav>
+
+        <div class="heroSlidesContainer">
+          <div class="heroSlides">
+            <img class="hero__img" src="./images/adverts/banner1.jfif" alt="banner"/>
+            <img class="hero__img" src="./images/adverts/banner2.jfif" alt="banner"/>
+            <img class="hero__img" src="./images/adverts/banner3.jfif" alt="banner"/>
+          </div>
+
+          <div class="dots">
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="brandScroll">
+      <div class="brandNames">
+        <h3 class="brand__name">OPPO</h3>
+        <h3 class="brand__name">DELL</h3>
+        <h3 class="brand__name">LENOVO</h3>
+        <h3 class="brand__name">ASUS</h3>
+        <h3 class="brand__name">SAMSUNG</h3>
+        <h3 class="brand__name">SONY</h3>
+        
+        <h3 class="brand__name">OPPO</h3>
+        <h3 class="brand__name">DELL</h3>
+        <h3 class="brand__name">LENOVO</h3>
+        <h3 class="brand__name">ASUS</h3>
+        <h3 class="brand__name">SAMSUNG</h3>
+        <h3 class="brand__name">SONY</h3>
+      </div>
+    </div>
+
+    <section class="productsSection">
+      <div class="adSidebar">
+        <img class="ad__img" src="./images/adverts/side-advert1.jfif" alt="advert"/>
+        <img class="ad__img" src="./images/adverts/side-advert2.jfif" alt="advert"/>
+        <img class="ad__img" src="./images/adverts/side-advert3.jfif" alt="advert"/>
+      </div>
+
+      <div class="productsContainer">
+        <div class="adProducts">
+          <img class="ad__product__img" src="./images/adverts/advert1.jfif" alt="advert"/>
+          <img class="ad__product__img" src="./images/adverts/advert2.jfif" alt="advert"/>
+        </div>
+
+        <div class="productTheme">
+          <h3 class="product__heading">Best Sellers</h3>
+
+          <div class="productCards">
+            <div class="productCard">
+              <div class="productCover">
+                <span class="sale__amount">11%</span>
+                <button class="favoriteBtn">
+                  <img class="small__icon heart__img" src="./images/icons/heart.png" alt="favorite"/>
+                </button>
+                <img class="product__img" src="./images/subimages/cellphone1.jpg" alt="product"/>
+              </div>
+
+              <h4 class="product__name">
+                Tracfone | Motorola Moto g Play | Locked | 32GB | 5000mAh Battery | 16MP Triple Camera System | 6.5 inches 90Hz HD+ Display | Black
+              </h4>
+              <div class="productRating">
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/empty-star.png" alt="star"/>
+                24
+              </div>
+              <div class="product__price">$49.99</div>
+
+              <button class="cartBtn">
+                <img class="small__icon cart__img" src="./images/icons/cart.png" alt="add to cart"/>
+              </button>
+            </div>
+
+            <div class="productCard">
+              <div class="productCover">
+                <span class="sale__amount">11%</span>
+                <button class="favoriteBtn">
+                  <img class="small__icon heart__img" src="./images/icons/heart.png" alt="favorite"/>
+                </button>
+                <img class="product__img" src="./images/subimages/computer2.jpg" alt="product"/>
+              </div>
+
+              <h4 class="product__name">
+                HP Chromebook 14 Laptop, Intel Celeron N4120, 4 GB RAM, 64 GB eMMC, 14" HD Display, Chrome OS, Thin Design, 4K Graphics, Long Battery Life, Ash Gray Keyboard (14a-na0226nr, 2022, Mineral Silver)              
+              </h4>
+              <div class="productRating">
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/empty-star.png" alt="star"/>
+                24
+              </div>
+              <div class="product__price">$171</div>
+
+              <button class="cartBtn">
+                <img class="small__icon cart__img" src="./images/icons/cart.png" alt="add to cart"/>
+              </button>
+            </div>
+
+            <div class="productCard">
+              <div class="productCover">
+                <span class="sale__amount">11%</span>
+                <button class="favoriteBtn">
+                  <img class="small__icon heart__img" src="./images/icons/heart.png" alt="favorite"/>
+                </button>
+                <img class="product__img" src="./images/subimages/cellphone4.jpg" alt="product"/>
+              </div>
+
+              <h4 class="product__name">
+                Dell Inspiron Touchscreen Laptop, 15.6" Business & Student Laptop Computer, Windows 11 Pro Laptop 32GB RAM 1TB SSD, Intel i5-1155G7 Processor, Full HD IPS Display, Numeric Keypad, HDMI, Carbon Black              
+              </h4>
+              <div class="productRating">
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/empty-star.png" alt="star"/>
+                24
+              </div>
+              <div class="product__price">$519</div>
+
+              <button class="cartBtn">
+                <img class="small__icon cart__img" src="./images/icons/cart.png" alt="add to cart"/>
+              </button>
+            </div>
+
+            <div class="productCard">
+              <div class="productCover">
+                <span class="sale__amount">11%</span>
+                <button class="favoriteBtn">
+                  <img class="small__icon heart__img" src="./images/icons/heart.png" alt="favorite"/>
+                </button>
+                <img class="product__img" src="./images/subimages/cellphone2.jpg" alt="product"/>
+              </div>
+
+              <h4 class="product__name">
+                Motorola Moto G 5G | 2024 | Unlocked | Made for US 4/128GB | 50MP Camera | Sage Green              
+              </h4>
+              <div class="productRating">
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/empty-star.png" alt="star"/>
+                24
+              </div>
+              <div class="product__price">$139</div>
+
+              <button class="cartBtn">
+                <img class="small__icon cart__img" src="./images/icons/cart.png" alt="add to cart"/>
+              </button>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="productAdvert">
+          <img src="./images/adverts/advert3.jfif" alt="advert"/>
+        </div>
+        
+        <div class="productTheme">
+          <h3 class="product__heading">Smartphones</h3>
+
+          <div class="productCards">
+            <div class="productCard">
+              <div class="productCover">
+                <span class="sale__amount">11%</span>
+                <button class="favoriteBtn">
+                  <img class="small__icon heart__img" src="./images/icons/heart.png" alt="favorite"/>
+                </button>
+                <img class="product__img" src="./images/subimages/cellphone1.jpg" alt="product"/>
+              </div>
+
+              <h4 class="product__name">
+                Tracfone | Motorola Moto g Play | Locked | 32GB | 5000mAh Battery | 16MP Triple Camera System | 6.5 inches 90Hz HD+ Display | Black
+              </h4>
+              <div class="productRating">
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/empty-star.png" alt="star"/>
+                24
+              </div>
+              <div class="product__price">$49.99</div>
+
+              <button class="cartBtn">
+                <img class="small__icon cart__img" src="./images/icons/cart.png" alt="add to cart"/>
+              </button>
+            </div>
+
+            <div class="productCard">
+              <div class="productCover">
+                <span class="sale__amount">11%</span>
+                <button class="favoriteBtn">
+                  <img class="small__icon heart__img" src="./images/icons/heart.png" alt="favorite"/>
+                </button>
+                <img class="product__img" src="./images/subimages/cellphone2.jpg" alt="product"/>
+              </div>
+
+              <h4 class="product__name">
+                Motorola Moto G 5G | 2024 | Unlocked | Made for US 4/128GB | 50MP Camera | Sage Green      
+              </h4>        
+              <div class="productRating">
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/empty-star.png" alt="star"/>
+                24
+              </div>
+              <div class="product__price">$139</div>
+
+              <button class="cartBtn">
+                <img class="small__icon cart__img" src="./images/icons/cart.png" alt="add to cart"/>
+              </button>
+            </div>
+
+            <div class="productCard">
+              <div class="productCover">
+                <span class="sale__amount">11%</span>
+                <button class="favoriteBtn">
+                  <img class="small__icon heart__img" src="./images/icons/heart.png" alt="favorite"/>
+                </button>
+                <img class="product__img" src="./images/subimages/cellphone3.jpg" alt="product"/>
+              </div>
+
+              <h4 class="product__name">
+                SAMSUNG Galaxy S24 FE AI Phone, 128GB Unlocked Android Smartphone, High-Res 50MP Camera, Long Battery Life, AMOLED Bright Display, US Version, 2024, US 1 Yr Warranty, Graphite
+              </h4>
+              <div class="productRating">
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/empty-star.png" alt="star"/>
+                24
+              </div>
+              <div class="product__price">$649.99</div>
+
+              <button class="cartBtn">
+                <img class="small__icon cart__img" src="./images/icons/cart.png" alt="add to cart"/>
+              </button>
+            </div>
+
+            <div class="productCard">
+              <div class="productCover">
+                <span class="sale__amount">11%</span>
+                <button class="favoriteBtn">
+                  <img class="small__icon heart__img" src="./images/icons/heart.png" alt="favorite"/>
+                </button>
+                <img class="product__img" src="./images/subimages/cellphone4.jpg" alt="product"/>
+              </div>
+
+              <h4 class="product__name">
+                BLU G64 | 2024 | All-Day Battery | Unlocked | 6.8” HD+ Infinity Display | 256GB | Dual 50MP Camera | US Warranty| Orange
+              </h4>
+              <div class="productRating">
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/empty-star.png" alt="star"/>
+                24
+              </div>
+              <div class="product__price">$96</div>
+
+              <button class="cartBtn">
+                <img class="small__icon cart__img" src="./images/icons/cart.png" alt="add to cart"/>
+              </button>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="productTheme">
+          <h3 class="product__heading">Computers</h3>
+
+          <div class="productCards">
+            <div class="productCard">
+              <div class="productCover">
+                <span class="sale__amount">11%</span>
+                <button class="favoriteBtn">
+                  <img class="small__icon heart__img" src="./images/icons/heart.png" alt="favorite"/>
+                </button>
+                <img class="product__img" src="./images/subimages/computer1.jpg" alt="product"/>
+              </div>
+
+              <h4 class="product__name">
+                ASUS ROG Strix G16 (2025) Gaming Laptop, 16” ROG Nebula Display 16:10 2.5K 240Hz/3ms, NVIDIA® GeForce RTX™ 5070 Ti GPU, Intel® Core™ Ultra 9 275HX Processor, 32GB DDR5, 1TB SSD, Wi-Fi 7, Win11 Home
+              </h4>
+              <div class="productRating">
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/empty-star.png" alt="star"/>
+                24
+              </div>
+              <div class="product__price">$1499</div>
+
+              <button class="cartBtn">
+                <img class="small__icon cart__img" src="./images/icons/cart.png" alt="add to cart"/>
+              </button>
+            </div>
+
+            <div class="productCard">
+              <div class="productCover">
+                <span class="sale__amount">11%</span>
+                <button class="favoriteBtn">
+                  <img class="small__icon heart__img" src="./images/icons/heart.png" alt="favorite"/>
+                </button>
+                <img class="product__img" src="./images/subimages/computer2.jpg" alt="product"/>
+              </div>
+
+              <h4 class="product__name">
+                HP Chromebook 14 Laptop, Intel Celeron N4120, 4 GB RAM, 64 GB eMMC, 14" HD Display, Chrome OS, Thin Design, 4K Graphics, Long Battery Life, Ash Gray Keyboard (14a-na0226nr, 2022, Mineral Silver)              
+              </h4>
+              <div class="productRating">
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/empty-star.png" alt="star"/>
+                24
+              </div>
+              <div class="product__price">$171</div>
+
+              <button class="cartBtn">
+                <img class="small__icon cart__img" src="./images/icons/cart.png" alt="add to cart"/>
+              </button>
+            </div>
+
+            <div class="productCard">
+              <div class="productCover">
+                <span class="sale__amount">11%</span>
+                <button class="favoriteBtn">
+                  <img class="small__icon heart__img" src="./images/icons/heart.png" alt="favorite"/>
+                </button>
+                <img class="product__img" src="./images/subimages/computer3.jpg" alt="product"/>
+              </div>
+
+              <h4 class="product__name">
+                Acer Aspire 3 A315-24P-R7VH Slim Laptop | 15.6" Full HD | AMD Ryzen 3 7320U Quad-Core | AMD Radeon Graphics | 8GB LPDDR5 | 128GB NVMe SSD | Wi-Fi 6 | Windows 11 Home              
+              </h4>
+              <div class="productRating">
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/empty-star.png" alt="star"/>
+                24
+              </div>
+              <div class="product__price">$319</div>
+
+              <button class="cartBtn">
+                <img class="small__icon cart__img" src="./images/icons/cart.png" alt="add to cart"/>
+              </button>
+            </div>
+
+            <div class="productCard">
+              <div class="productCover">
+                <span class="sale__amount">11%</span>
+                <button class="favoriteBtn">
+                  <img class="small__icon heart__img" src="./images/icons/heart.png" alt="favorite"/>
+                </button>
+                <img class="product__img" src="./images/subimages/computer4.jpg" alt="product"/>
+              </div>
+
+              <h4 class="product__name">
+                Dell Inspiron Touchscreen Laptop, 15.6" Business & Student Laptop Computer, Windows 11 Pro Laptop 32GB RAM 1TB SSD, Intel i5-1155G7 Processor, Full HD IPS Display, Numeric Keypad, HDMI, Carbon Black              
+              </h4>
+              <div class="productRating">
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/filled-star.png" alt="star"/>
+                <img class="star__img" src="./images/icons/empty-star.png" alt="star"/>
+                24
+              </div>
+              <div class="product__price">$519</div>
+
+              <button class="cartBtn">
+                <img class="small__icon cart__img" src="./images/icons/cart.png" alt="add to cart"/>
+              </button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footerUpper">
+        <div class="footerIntro">
+          <div class="footerSlogan">
+            <h6 class="footerBrand">BRAND NAME</h6>
+            <div class="brandSlogan">Enter your slogan here</div>
+          </div>
+
+          <div class="footerAbout">
+            <h7 class="about__heading">About us</h7>
+            <p class="about__para">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+            </p>
+          </div>
+        </div>
+
+        <div class="footerColumn">
+          <h7 class="footer__heading">Services</h7>
+
+          <div class="footerLinks">
+            <a class="footer__link">Planning</a>
+            <a class="footer__link">Research</a>
+            <a class="footer__link">Consulting</a>
+            <a class="footer__link">Analysis</a>
+            <a class="footer__link">User Testing</a>
+          </div>
+        </div>
+
+        <div class="footerColumn">
+          <h7 class="footer__heading">Company</h7>
+
+          <div class="footerLinks">
+            <a class="footer__link">Who We Are</a>
+            <a class="footer__link">Our Services</a>
+            <a class="footer__link">Our Clients</a>
+            <a class="footer__link">Pricing</a>
+            <a class="footer__link">Contact Us</a>
+          </div>
+        </div>
+
+        <div class="footerColumn">
+          <h7 class="footer__heading">Contact Us</h7>
+
+          <div class="footerLinks">
+            <div class="infor__details">
+              <b>Call:</b> <br/> +0123 456 789 00
+            </div>
+            <div class="infor__details">
+              <b>Email:</b> <br/> user@example.com
+            </div>
+          </div>
+        </div>
+
+        <div class="footerInteract">
+          <form class="emailForm">
+            <input class="email__input" type="email" placeholder="Write Email"/>
+            <button class="emailBtn">
+              <img class="small__icon send__img" src="./images/icons/send.png" alt="send"/>
+            </button>
+          </form>
+
+          <div class="footerSocial">
+            <h7 class="footer__heading">Follow us</h7>
+            <div class="socialLinks">
+              <a class="icon social__link"><img class="social__img facebook__img" src="./images/icons/facebook.png" alt="facebook"/></a>
+              <a class="icon social__link"><img class="social__img twitter__img" src="./images/icons/twitter.png" alt="twitter"/></a>
+              <a class="icon social__link"><img class="social__img facebook__img" src="./images/icons/youtube.png" alt="facebook"/></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footerLower">
+        Privacy Policy | Our History | What We Go
+      </div>
+    </footer>
+  </main>
+  
+  <script src="./js/javascript.js"></script>
+</body>
+</html>
