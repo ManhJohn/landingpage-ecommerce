@@ -39,6 +39,15 @@
   .header {
     top: 0;
   }
+
+  /*form*/
+  .searchForm {
+    position: absolute;
+    top: 100%;
+    left: 20px;
+    right: 20px;
+    width: unset;
+  }
   
   .main {
     top: 100px;
@@ -115,15 +124,6 @@
     font-size: var(--fonts12);
   }
 
-  /*form*/
-  .searchForm {
-    position: absolute;
-    top: 100%;
-    left: 20px;
-    right: 20px;
-    width: unset;
-  }
-
   .heroNav {
     padding: 0 10px;
   }
@@ -194,7 +194,21 @@
     padding: 10px;
   }
 
+  /*multiple products .div*/
+  .productCards {
+    gap: 10px;
+  }
+
+  /*a product .div*/
+  .productCard {
+    width: calc((100% - 10px) / 2);
+  }
+
   .adProducts {
     gap: 10px;
+  }
+
+  .ad__product__img {
+    width: calc((100% - 10px) / 2);
   }
 }
